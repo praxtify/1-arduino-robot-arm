@@ -283,7 +283,7 @@ For questions, bugs or suggestions, open an [issue](../../issues). If you like t
 
 **Previous project in the series:** [0-mujoco-inverse-kinematics](https://github.com/praxtify/0-mujoco-inverse-kinematics): solving the inverse kinematics of the same arm from scratch.
 
-**Next project in the series:** 2-arduino-radar: building a desk radar with an HC-SR04 and an SG90. Coming very soon.
+**Next project in the series:** [2-arduino-radar](https://github.com/praxtify/2-arduino-radar): building a desk radar with an HC-SR04 and an SG90. It's live now, go check it out.
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -561,7 +561,7 @@ Soru, hata ya da öneri için bir [issue](../../issues) aç. Projeyi beğendiyse
 
 **Serinin önceki projesi:** [0-mujoco-inverse-kinematics](https://github.com/praxtify/0-mujoco-inverse-kinematics): aynı kolun ters kinematiğini sıfırdan çözüyoruz.
 
-**Serinin sıradaki projesi:** 2-arduino-radar: HC-SR04 ve SG90 ile masanın radarını kuruyoruz. Çok yakında.
+**Serinin sıradaki projesi:** [2-arduino-radar](https://github.com/praxtify/2-arduino-radar): HC-SR04 ve SG90 ile masanın radarını kuruyoruz. Yayında, hemen göz at.
 
 <p align="right"><a href="#top">↑ Başa dön</a></p>
 
@@ -840,6 +840,6 @@ Für Fragen, Fehler oder Vorschläge eröffne ein [Issue](../../issues). Wenn di
 
 **Vorheriges Projekt der Serie:** [0-mujoco-inverse-kinematics](https://github.com/praxtify/0-mujoco-inverse-kinematics): Wir lösen die inverse Kinematik desselben Arms von Grund auf.
 
-**Nächstes Projekt der Serie:** 2-arduino-radar: Wir bauen mit HC-SR04 und SG90 ein Radar für den Schreibtisch. Schon sehr bald.
+**Nächstes Projekt der Serie:** [2-arduino-radar](https://github.com/praxtify/2-arduino-radar): Wir bauen mit HC-SR04 und SG90 ein Radar für den Schreibtisch. Jetzt online, schau es dir an.
 
 <p align="right"><a href="#top">↑ Nach oben</a></p>
